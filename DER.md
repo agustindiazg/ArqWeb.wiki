@@ -1,2 +1,4 @@
 # Diagrama de Entidad-Relación
-![DER](https://imgur.com/a/xSEsylr)
+
+
+[[https://github.com/AgussDiaz28/ArqWeb/blob/master/der.PNG|alt=DER]]
