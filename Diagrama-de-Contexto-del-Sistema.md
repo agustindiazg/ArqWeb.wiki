@@ -1,1 +1,1 @@
-[[https://github.com/AgussDiaz28/ArqWeb/blob/master/componentes%20y%20estructura.png|alt=DER]]
+[[https://github.com/AgussDiaz28/ArqWeb/blob/master/diagrama%20de%20sistema.png|alt=DER]]
