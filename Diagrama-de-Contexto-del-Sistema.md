@@ -34,6 +34,7 @@ Sus Endpoint y servicios más característicos son:
     * **/trabajosRevisados/{id}:** devuelve todos los trabajos que estan siendo evaluados actualmente, es decir, aquellos que han sido aceptados luego de haber sido asignados.
     * **/trabajosRevisados/{id}/{fechaInicio}/{fechaFin}:** igual que el anterior pero con la condición extra de que la fecha de los trabajos este entre el rango especificado con_ {fechaInicio}_ y _{fechaFin}_.
 
+Al poner en marcha el servidor, el sistema es desplegado por Tomcat como un servlet y asi es como el sistema se ejecuta.
 
 ## Flujo del sistema:
 
