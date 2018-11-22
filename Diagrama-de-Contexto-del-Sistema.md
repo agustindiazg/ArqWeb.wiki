@@ -15,7 +15,9 @@ El sistema, programado en el lenguaje de programación Java, cuenta con las sigu
 * **MySQL:**
   * El driver JDBC (Java Database Conectivity) ha sido configurado para utilizar MySQL como sistema de gestión de base de datos.
 
-El archivo web.xml tiene la configuración que le indica a Jersey donde se encuentran los controladores y cual es el Endpoint principal para comunicarse con la api, la cual es http://localhost:8080/ArqWeb/api/
+En el archivo [persistence.xml](https://github.com/AgussDiaz28/ArqWeb/blob/master/src/main/java/META-INF/persistence.xml) se especifica el driver de la base de datos a utilizar (MySQL), asi como rutay credenciales de acceso. Además se declaran las entidades que luego hibernate se encargara de persistir.
+
+El archivo [web.xml](https://github.com/AgussDiaz28/ArqWeb/blob/master/WebContent/WEB-INF/web.xml) tiene la configuración que le indica a Jersey donde se encuentran los controladores y cual es el Endpoint principal para comunicarse con la api, la cual es http://localhost:8080/ArqWeb/api/
 
 El controlador mas importante, responsable de comunicarse con los servicios indispensables, es: UsuarioController.
 
