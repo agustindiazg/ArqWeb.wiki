@@ -15,14 +15,14 @@ El sistema, programado en el lenguaje de programación Java, cuenta con las sigu
 * **MySQL:**
   * El driver JDBC (Java Database Conectivity) ha sido configurado para utilizar MySQL como sistema de gestión de base de datos.
 
-El archivo web.xml tiene la configuración que le indica a Jersey donde se encuentran los controladores y cual es el Endpoint principal para comunicarse con la api, la cual es http://Localhost:8080/ArqWeb/api/
+El archivo web.xml tiene la configuración que le indica a Jersey donde se encuentran los controladores y cual es el Endpoint principal para comunicarse con la api, la cual es http://localhost:8080/ArqWeb/api/
 
 El controlador mas importante, responsable de comunicarse con los servicios indispensables, es: UsuarioController.
 
 Sus Endpoint y servicios más característicos son:
 
 * **UsuarioController:**
-  * **Path:** http://Localhost:8080/ArqWeb/api/usuario/
+  * **Path:** http://localhost:8080/ArqWeb/api/usuario/
   * **Servicios:**
     * **/:** devuelve todos los usuarios (autores y revisores).
     * **/{id}:** devuelve un usuario con id = _{id}_, donde "_{id}_" es un número entero.
